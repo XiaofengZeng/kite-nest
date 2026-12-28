@@ -6,6 +6,9 @@
   "packageManager": "pnpm@9.5.0",
   "scripts": {
     "dev:demo-webgl": "cd apps/demo-webgl && vite",
+    "dev:kite-zpd": "pnpm --filter kite-zpd dev",
+    "build:kite-zpd": "pnpm --filter kite-zpd build",
+    "check:zpd-public": "node apps/zpd/scripts/check-public.mjs",
     "build": "pnpm -r run build",
     "build:ui": "cd packages/ui && pnpm build",
     "format": "pnpm exec prettier --write --cache .",

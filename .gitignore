@@ -26,3 +26,7 @@ dist-ssr
 pnpm-lock.yaml
 
 TODO.md
+
+# VitePress
+**/.vitepress/cache
+**/.vitepress/dist

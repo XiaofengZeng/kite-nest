@@ -1,0 +1,14 @@
+{
+  "issues": [
+    {
+      "issue": 1,
+      "date": "2026-12-28",
+      "topic_key": "vue-reactivity-proxy-boundary",
+      "slug": "2026-12-28-vue-reactivity-proxy-boundary",
+      "title": "代理的边界：你摸到的每一层，都被包了一层",
+      "domain": "前端 / 响应式系统",
+      "level": 3,
+      "concepts": ["Vue Proxy", "shallowRef", "markRaw", "OpenLayers", "响应式边界"]
+    }
+  ]
+}

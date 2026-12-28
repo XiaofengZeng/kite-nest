@@ -1,0 +1,68 @@
+name: Deploy kite-zpd to Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'apps/zpd/**'
+      - '.github/workflows/deploy-kite-zpd.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --no-frozen-lockfile
+
+      - name: Check public content
+        run: pnpm run check:zpd-public
+
+      - name: Build kite-zpd
+        run: pnpm --filter kite-zpd build
+
+      - name: Prepare Pages artifact (zpd subdirectory)
+        run: |
+          mkdir -p pages-artifact/zpd
+          cp -r apps/zpd/.vitepress/dist/* pages-artifact/zpd/
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v4
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: pages-artifact
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

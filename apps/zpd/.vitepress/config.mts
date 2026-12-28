@@ -1,0 +1,31 @@
+import { defineConfig } from 'vitepress'
+
+export default defineConfig({
+  title: 'Kite ZPD',
+  description: '最近发展区：每日拓展认知边界的公开学习笔记',
+  lang: 'zh-CN',
+  base: '/kite-nest/zpd/',
+  cleanUrls: true,
+  themeConfig: {
+    nav: [
+      { text: '首页', link: '/' },
+      { text: '关于', link: '/about' },
+    ],
+    sidebar: [
+      {
+        text: '期刊',
+        items: [
+          { text: '第 01 期 · 代理的边界', link: '/posts/2026-12-28-vue-reactivity-proxy-boundary' },
+        ],
+      },
+    ],
+    socialLinks: [
+      { icon: 'github', link: 'https://github.com/XiaofengZeng/kite-nest/tree/main/apps/zpd' },
+    ],
+    docFooter: {
+      prev: false,
+      next: false,
+    },
+    outline: { level: [2, 3] },
+  },
+})

@@ -1,0 +1,27 @@
+---
+layout: home
+hero:
+  name: Kite ZPD
+  text: 最近发展区
+  tagline: 每天一道可迁移的认知拓展：机制、判据、检验题。内容由 Agent 生成，经脱敏后公开。
+  actions:
+    - theme: brand
+      text: 阅读最新一期
+      link: /posts/2026-12-28-vue-reactivity-proxy-boundary
+    - theme: alt
+      text: 关于本站
+      link: /about
+features:
+  - title: 机制先于结论
+    details: 不只记「改哪里」，还追问 Proxy、身份语义与变更通知权归属。
+  - title: 可核实来源
+    details: 关键观点附官方文档与公开文章链接，便于自行核对。
+  - title: 三道检验题
+    details: 每期文末附可作答的封闭式问题，先自测再对照参考答案。
+---
+
+## 往期
+
+| 期号 | 日期 | 主题 |
+| --- | --- | --- |
+| 01 | 2026-12-28 | [代理的边界：Vue 响应式与第三方引擎实例](/posts/2026-12-28-vue-reactivity-proxy-boundary) |
