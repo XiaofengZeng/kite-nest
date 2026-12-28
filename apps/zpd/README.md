@@ -20,4 +20,4 @@ pnpm run build:kite-zpd
 | `ledger.json` | 已发布主题索引（去重用） |
 | `scripts/check-public.mjs` | 公开稿通用校验 |
 
-每日生成与飞书提醒由 **kite-sanctum** 的 Hermes `/ks-zpd-daily`（12:10）负责。
+每日生成与飞书提醒由私有知识库侧的 Hermes 任务（中午 12:10）负责；编排不在本公开仓库内。
