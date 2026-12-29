@@ -16,6 +16,7 @@ export default defineConfig({
         text: '期刊',
         items: [
           { text: '第 01 期 · 代理的边界', link: '/posts/2026-12-28-vue-reactivity-proxy-boundary' },
+          { text: '第 02 期 · 点积查表', link: '/posts/2026-12-29-attention-scaled-dot-product' },
         ],
       },
     ],

@@ -9,6 +9,16 @@
       "domain": "前端 / 响应式系统",
       "level": 3,
       "concepts": ["Vue Proxy", "shallowRef", "markRaw", "OpenLayers", "响应式边界"]
+    },
+    {
+      "issue": 2,
+      "date": "2026-12-29",
+      "topic_key": "attention-scaled-dot-product-mask",
+      "slug": "2026-12-29-attention-scaled-dot-product",
+      "title": "点积查表：注意力里的缩放、掩码与归一化",
+      "domain": "AI / 深度学习原理",
+      "level": 3,
+      "concepts": ["缩放点积注意力", "softmax", "温度", "因果掩码", "Nadaraya-Watson"]
     }
   ]
 }
