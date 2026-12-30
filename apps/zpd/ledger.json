@@ -19,6 +19,16 @@
       "domain": "AI / 深度学习原理",
       "level": 3,
       "concepts": ["缩放点积注意力", "softmax", "温度", "因果掩码", "Nadaraya-Watson"]
+    },
+    {
+      "issue": 3,
+      "date": "2026-12-30",
+      "topic_key": "rope-rotary-phase-relative-position",
+      "slug": "2026-12-30-rope-rotary-phase-relative-position",
+      "title": "相位即距离：RoPE 的旋转、波长与长度外推",
+      "domain": "AI / 深度学习原理",
+      "level": 3,
+      "concepts": ["RoPE", "旋转位置编码", "复数相位", "波长", "混叠", "位置插值", "YaRN"]
     }
   ]
 }

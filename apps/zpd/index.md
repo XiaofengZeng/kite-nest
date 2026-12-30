@@ -7,7 +7,7 @@ hero:
   actions:
     - theme: brand
       text: 阅读最新一期
-      link: /posts/2026-12-29-attention-scaled-dot-product
+      link: /posts/2026-12-30-rope-rotary-phase-relative-position
     - theme: alt
       text: 关于本站
       link: /about
@@ -24,5 +24,6 @@ features:
 
 | 期号 | 日期 | 主题 |
 | --- | --- | --- |
+| 03 | 2026-12-30 | [相位即距离：RoPE 的旋转、波长与长度外推](/posts/2026-12-30-rope-rotary-phase-relative-position) |
 | 02 | 2026-12-29 | [点积查表：注意力里的缩放、掩码与归一化](/posts/2026-12-29-attention-scaled-dot-product) |
 | 01 | 2026-12-28 | [代理的边界：Vue 响应式与第三方引擎实例](/posts/2026-12-28-vue-reactivity-proxy-boundary) |
