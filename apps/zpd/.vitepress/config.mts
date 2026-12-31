@@ -18,6 +18,7 @@ export default defineConfig({
           { text: '第 01 期 · 代理的边界', link: '/posts/2026-12-28-vue-reactivity-proxy-boundary' },
           { text: '第 02 期 · 点积查表', link: '/posts/2026-12-29-attention-scaled-dot-product' },
           { text: '第 03 期 · 相位即距离', link: '/posts/2026-12-30-rope-rotary-phase-relative-position' },
+          { text: '第 04 期 · 边界即长度', link: '/posts/2026-12-31-utf8-prefix-code-self-sync' },
         ],
       },
     ],

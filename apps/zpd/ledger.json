@@ -29,6 +29,16 @@
       "domain": "AI / 深度学习原理",
       "level": 3,
       "concepts": ["RoPE", "旋转位置编码", "复数相位", "波长", "混叠", "位置插值", "YaRN"]
+    },
+    {
+      "issue": 4,
+      "date": "2026-12-31",
+      "topic_key": "utf8-prefix-code-self-sync",
+      "slug": "2026-12-31-utf8-prefix-code-self-sync",
+      "title": "边界即长度：UTF-8 的前缀位、自同步与乱码的来历",
+      "domain": "前端 / 字符编码",
+      "level": 2,
+      "concepts": ["UTF-8", "Unicode 码点", "UTF-16 码元", "代理对", "前缀码", "自同步", "NFC/NFD 归一化"]
     }
   ]
 }
