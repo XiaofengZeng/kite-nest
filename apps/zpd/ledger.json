@@ -39,6 +39,16 @@
       "domain": "前端 / 字符编码",
       "level": 2,
       "concepts": ["UTF-8", "Unicode 码点", "UTF-16 码元", "代理对", "前缀码", "自同步", "NFC/NFD 归一化"]
+    },
+    {
+      "issue": 5,
+      "date": "2027-01-01",
+      "topic_key": "proxy-convention-vs-tun-takeover",
+      "slug": "2027-01-01-proxy-convention-vs-tun-takeover",
+      "title": "约定与接管：系统代理为什么会漏，TUN 为什么拦得住",
+      "domain": "系统 / 网络",
+      "level": 2,
+      "concepts": ["应用层代理", "TUN 虚拟网卡", "路由表与默认路由", "最长前缀匹配", "DNS 泄漏", "WinINet/WinHTTP"]
     }
   ]
 }
