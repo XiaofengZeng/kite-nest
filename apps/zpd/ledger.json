@@ -49,6 +49,16 @@
       "domain": "系统 / 网络",
       "level": 2,
       "concepts": ["应用层代理", "TUN 虚拟网卡", "路由表与默认路由", "最长前缀匹配", "DNS 泄漏", "WinINet/WinHTTP"]
+    },
+    {
+      "issue": 6,
+      "date": "2027-01-02",
+      "topic_key": "cognitive-load-working-memory-chunking",
+      "slug": "2027-01-02-cognitive-load-working-memory-chunking",
+      "title": "一次只能拿四样：工作记忆、组块与认知负荷",
+      "domain": "认知 / 学习科学",
+      "level": 2,
+      "concepts": ["工作记忆", "组块", "认知负荷", "内在负荷", "外在负荷", "相关负荷"]
     }
   ]
 }

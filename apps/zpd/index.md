@@ -7,7 +7,7 @@ hero:
   actions:
     - theme: brand
       text: 阅读最新一期
-      link: /posts/2027-01-01-proxy-convention-vs-tun-takeover
+      link: /posts/2027-01-02-cognitive-load-working-memory-chunking
     - theme: alt
       text: 关于本站
       link: /about
@@ -24,6 +24,7 @@ features:
 
 | 期号 | 日期 | 主题 |
 | --- | --- | --- |
+| 06 | 2027-01-02 | [一次只能拿四样：工作记忆、组块与认知负荷](/posts/2027-01-02-cognitive-load-working-memory-chunking) |
 | 05 | 2027-01-01 | [约定与接管：系统代理为什么会漏，TUN 为什么拦得住](/posts/2027-01-01-proxy-convention-vs-tun-takeover) |
 | 04 | 2026-12-31 | [边界即长度：UTF-8 的前缀位、自同步与乱码的来历](/posts/2026-12-31-utf8-prefix-code-self-sync) |
 | 03 | 2026-12-30 | [相位即距离：RoPE 的旋转、波长与长度外推](/posts/2026-12-30-rope-rotary-phase-relative-position) |
